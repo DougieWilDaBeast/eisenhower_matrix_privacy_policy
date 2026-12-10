@@ -43,7 +43,7 @@
 <body>
 
   <h1>Privacy Policy</h1>
-  <p class="effective-date">Effective date: November 25, 2026</p>
+  <p class="effective-date">Effective date: December 10, 2026</p>
 
   <p>
     Eisenhower Matrix ("the App") is a free task management application with an optional one-time Pro upgrade. Your privacy is important to us.
@@ -60,6 +60,7 @@
       <li>Your tasks and notes are saved only on your phone. There is no account and no sign-in.</li>
       <li>The App has no analytics, no ads, no crash reporting and no server of ours, so there is nowhere for your tasks to go unless you send them somewhere yourself.</li>
       <li>Data leaves your phone only when you export, share or back it up, to the place you choose. Android's own phone backup may also copy it to your Google account.</li>
+      <li>From version 1.6.0, if you tap <strong>Get details</strong> on a saved link, your phone opens that one web page to read its title. Nothing else is sent, and we never see it.</li>
       <li>We never see your tasks. We only see emails you choose to send us and public reviews. If you buy Pro, Google handles the payment; we get a sales record from Google with an order number and country, never your card details or your tasks.</li>
       <li>You can check it: turn on airplane mode and the App still works fully.</li>
     </ul>
@@ -134,8 +135,10 @@
       <tr><td>Account / login services</td><td>No</td></tr>
       <tr><td>Payments</td><td>Google Play Billing, only for the optional Pro purchase</td></tr>
       <tr><td>Speech to text</td><td>Your phone's own speech service, only when you tap the microphone (see Permissions)</td></tr>
+      <tr><td>Link details</td><td>The web page of a saved link, only when you tap Get details (see below)</td></tr>
     </tbody>
   </table>
+  <p><strong>Saved links: Get details (version 1.6.0 and later).</strong> When you save a link, the App stores it on your phone and goes nowhere. If you tap <strong>Get details</strong> on a saved link, your phone opens that one web page to read its title and short description, the same as opening it in a browser. For YouTube, TikTok and Vimeo videos it asks that site's public lookup (oEmbed) for the video's title instead. Like any page you open, that site sees your device's internet address and the link you asked about. Nothing else is sent: not your tasks, not your other links. The title and description are then saved with the link on your phone. The App never does this by itself, and we never see which links you save.</p>
 
   <h2>6. Permissions</h2>
   <p>The App may request the following device permissions:</p>
@@ -145,7 +148,7 @@
     <li><strong>Run a foreground service</strong> - used only while the floating Quick Capture bubble is active, to keep it visible and responsive. While active, your device shows an ongoing notification. The service does nothing in the background other than display the bubble, and it stops when you dismiss the bubble.</li>
     <li><strong>Exact alarms</strong> - optional. If you allow it, reminders arrive at the exact minute you set instead of a few minutes late. You can turn it off in your device settings.</li>
     <li><strong>Run at startup</strong> - so reminders, scheduled backups and, if you turned it on, the Quick Capture bubble come back after your phone restarts.</li>
-    <li><strong>Internet access</strong> - used only if you configure the optional backup feature, or to download the optional on-device voice models described below.</li>
+    <li><strong>Internet access</strong> - used only if you configure the optional backup feature, when you tap Get details on a saved link, or to download the optional on-device voice models described below.</li>
     <li><strong>Notification access</strong> - only in test versions that include the notification test screen (see below), and only if you turn it on in your phone's settings.</li>
     <li><strong>Microphone</strong> - only in test versions that include the optional on-device voice features (see below), and only after you turn those on and allow it.</li>
   </ul>
